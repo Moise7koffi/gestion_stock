@@ -62,7 +62,7 @@ mon_stock.charger("stock.json")
 # ---------- BLOC 3 : le menu ----------
 choix = ""
 while choix != "q":
-    print(f"{nom} -> {quantite}")
+    print("1 - Afficher le stock")
     print("2 - Ajouter un produit")
     print("3 - Vendre un produit")
     print("4 - Alerte stock bas")
@@ -72,7 +72,7 @@ while choix != "q":
     choix = input("Votre choix : ")
     if choix == "1":
         mon_stock.afficher()
-        
+
     elif choix == "2":
         nom = input("Nom du produit : ").strip().lower()   
         quantite = demander_entier("Quantité à ajouter : ")
